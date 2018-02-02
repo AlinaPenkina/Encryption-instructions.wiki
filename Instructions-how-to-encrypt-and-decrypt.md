@@ -1,4 +1,4 @@
-1. How to create your public key:</br>
+1. How to create your public key:<br>
  `gpg --gen-key`
 After answer on several questions. If you made all right, public key will be created, but you need to save it. To do it type this command:
 `gpg --export -a "User Name" > public.key`
